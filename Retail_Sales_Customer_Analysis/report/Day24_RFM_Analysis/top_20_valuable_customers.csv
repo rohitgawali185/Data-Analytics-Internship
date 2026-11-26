@@ -1,0 +1,21 @@
+Customer ID,Customer Name,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,RFM_Total_Score,Customer_Segment,Customer_Rank
+SE-20110,Sanjit Engle,10,11,12209.438000000002,5,5,5,555,15,Champions,1
+JL-15835,John Lee,22,11,9799.923,5,5,5,555,15,Champions,1
+PK-19075,Pete Kriz,10,12,8646.934,5,5,5,555,15,Champions,1
+HM-14860,Harry Marie,3,10,8236.7648,5,5,5,555,15,Champions,1
+LC-16885,Lena Creighton,17,12,7663.126,5,5,5,555,15,Champions,1
+PO-18850,Patrick O'Brill,5,11,7473.8282,5,5,5,555,15,Champions,1
+DR-12880,Dan Reichenbach,4,9,6528.034000000001,5,5,5,555,15,Champions,1
+JG-15160,James Galang,2,11,6366.392,5,5,5,555,15,Champions,1
+WB-21850,William Brown,21,11,6160.102,5,5,5,555,15,Champions,1
+QJ-19255,Quincy Jones,26,9,6108.338,5,5,5,555,15,Champions,1
+BF-11170,Ben Ferrer,17,11,5907.972,5,5,5,555,15,Champions,1
+SM-20950,Suzanne McNair,26,12,5563.392,5,5,5,555,15,Champions,1
+MH-18115,Mick Hernandez,6,9,5503.093,5,5,5,555,15,Champions,1
+EP-13915,Emily Phan,13,17,5478.0608,5,5,5,555,15,Champions,1
+MP-18175,Mike Pelletier,17,9,5087.92,5,5,5,555,15,Champions,1
+AH-10210,Alan Hwang,7,9,4805.344,5,5,5,555,15,Champions,1
+DK-13225,Dean Katz,11,9,4802.394,5,5,5,555,15,Champions,1
+RA-19915,Russell Applegate,13,9,4793.543,5,5,5,555,15,Champions,1
+RB-19465,Rick Bensley,10,12,4715.466,5,5,5,555,15,Champions,1
+TP-21130,Theone Pippenger,9,9,4454.0560000000005,5,5,5,555,15,Champions,1

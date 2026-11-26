@@ -1,0 +1,16 @@
+Transformation,Affected Records,Details
+Duplicate Removal,0,Removed exact duplicate rows only
+Text Standardization,9994,Removed leading and trailing whitespace
+Category Standardization,0,Standardized Segment; missing labels filled as Unknown
+Category Standardization,0,Standardized Region; missing labels filled as Unknown
+Category Standardization,0,Standardized Category; missing labels filled as Unknown
+Category Standardization,0,Standardized Sub-Category; missing labels filled as Unknown
+Category Standardization,0,Standardized Ship Mode; missing labels filled as Unknown
+Date Conversion,0,Converted Order Date to datetime
+Date Conversion,0,Converted Ship Date to datetime
+Numeric Conversion,0,Converted Sales to numeric
+Numeric Conversion,0,Converted Quantity to numeric
+Numeric Conversion,0,Converted Discount to numeric
+Numeric Conversion,0,Converted Profit to numeric
+Numeric Conversion,0,Converted Postal Code to numeric
+Missing Value Review,0,Reviewed missing values; business metrics were not blindly imputed

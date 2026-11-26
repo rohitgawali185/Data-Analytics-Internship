@@ -1,0 +1,15 @@
+Issue,Column,Count,Details
+Dataset Overview,All Columns,9994,9994 records and 21 columns
+Duplicate Records,All Columns,0,Complete duplicate rows
+Invalid Dates,Order Date,0,Dates that could not be converted
+Invalid Dates,Ship Date,0,Dates that could not be converted
+Negative Values,Sales,0,Negative numeric values; requires investigation
+Negative Values,Quantity,0,Negative numeric values; requires investigation
+Negative Values,Discount,0,Negative numeric values; requires investigation
+Negative Values,Profit,1871,Negative numeric values; requires investigation
+Data Type,Order Date,1,Date column stored as string
+Data Type,Ship Date,1,Date column stored as string
+Potential Outliers,Sales,1167,Requires investigation
+Potential Outliers,Quantity,170,Requires investigation
+Potential Outliers,Discount,856,Requires investigation
+Potential Outliers,Profit,1881,Requires investigation
